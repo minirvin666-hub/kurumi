@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "axios": "^1.16.1",
+    "kurumi-fca": "^1.1.8"
+  }
+}
